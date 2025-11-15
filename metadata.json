@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Music Player",
+  "description": "A modern, sleek music player app built with React and Tailwind CSS, featuring AI-powered song insights from the Gemini API. Enjoy seamless playback, playlist management, and discover the stories behind your favorite tracks.",
+  "requestFramePermissions": []
+}
